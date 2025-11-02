@@ -1,0 +1,11 @@
+{
+  "devDependencies": {
+    "@babel/preset-react": "^7.28.5",
+    "vite": "^5.0.0"
+  },
+  "scripts": {
+  "dev": "vite",
+  "build": "vite build"
+}
+
+}
